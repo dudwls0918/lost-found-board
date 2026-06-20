@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Java / Spring
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+out/
+*.iml
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Environment
+.env
+*.local
+*.log
+
+# Uploaded files
+uploads/
